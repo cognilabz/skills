@@ -1,0 +1,5 @@
+interface:
+  display_name: "Repo Report Builder"
+  short_description: "Build interactive repo audit reports"
+  default_prompt: "Use $repo-report-builder to create an interactive source-code report for these repositories."
+
