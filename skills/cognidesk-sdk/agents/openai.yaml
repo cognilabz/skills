@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cognidesk SDK"
+  short_description: "Build Cognidesk agents correctly"
+  default_prompt: "Use $cognidesk-sdk to build or review a Cognidesk agent with the current SDK contracts."

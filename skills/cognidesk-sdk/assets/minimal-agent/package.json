@@ -1,0 +1,23 @@
+{
+  "name": "cognidesk-minimal-agent",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx conversation.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "latest",
+    "@cognidesk/core": "latest",
+    "@cognidesk/model": "latest",
+    "@cognidesk/storage": "latest",
+    "@libsql/client": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "tsx": "latest",
+    "typescript": "latest"
+  }
+}
+

@@ -3,6 +3,13 @@
   "notGrouped": "bottom",
   "groupings": [
     {
+      "title": "Cognidesk",
+      "description": "Skills for building, reviewing, and documenting Cognidesk SDK applications.",
+      "skills": [
+        "cognidesk-sdk"
+      ]
+    },
+    {
       "title": "Repository Analysis",
       "description": "Skills for reverse-engineering repositories, documenting systems, and planning modernization work.",
       "skills": [
@@ -11,4 +18,3 @@
     }
   ]
 }
-
